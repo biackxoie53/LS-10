@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primery: #222;
+    --secondary: #f2f2f2;
+    --accent: #ff9800;
+    --text:#000;
+    --radius:8px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: var(--text);
+    line-height: 1,5;
+}
+
+.header{
+    background: var(--primery);
+    color: white;
+    padding: 1rem;
+    position:relative;
+}
+
+.logo{
+    font-size: 1.2rem;
+}
+
+.header-actions{
+    display: flex;
+    gap: 0.5rem;
+}
+
+.menu-btn,
+#themeBtn{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.nav{
+    display: none;
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+}
+
+.nav a{
+    padding: 1rem;
+    color: white;
+    text-decoration: none;
+    border-top: 1px solid, #444;
+}
+
+.nav.active{
+    display: flex;
+}
+
+.container{ 
+    padding: 1rem;
+}
+.sidebar{
+    display: none;
+}
+
+.cards{
+    display: flex;
+    flex-direction:column ;
+    gap: 1rem;
+}
+
+.card{
+    background: var(--secondary);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.responsive-img{
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+}
+
+.footer{
+    margin-top: 2rem;
+    padding: 1rem;
+    text-align: center;
+    background-color: #eee;
+}
+
+@media (min-width:768px) {
+    body{
+        font-size: 17px;
+    }
+
+    .menu-btn{
+        display: none;
+    }
+
+    .nav{
+        display: flex;
+        position: static;
+        flex-direction: row;
+        background: none;
+    }
+
+    .nav a{
+        border:none;
+    }
+
+    .cards{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .card{
+        width: 40%;
+    }
+
+}
+
+@media (min-width: 1024px) {
+    body{
+        font-size: 18px;
+    }
+
+    .container{
+        margin: 0 auto;
+        max-width: 1200px;
+        display: flex;
+        gap: 2rem;
+    }
+
+    .sidebar{
+        display: block;
+        width: 25%;
+        background: #f7f7f7;
+        padding: 1rem;
+        border-radius: var(--radius);
+    }
+
+    .cards{
+        width: 75%;
+    }
+    .card{
+        width: 30%;
+    }
+} 
+
+.dark{
+    --primery:#111;
+    --secondary:#1e1e1e;
+    --text:#fff;
+}

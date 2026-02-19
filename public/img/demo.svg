@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f2f2f2"/>
+  <text x="400" y="230"
+        text-anchor="middle"
+        font-size="48"
+        fill="#555"
+        font-family="Arial">
+    Mobile First Demo
+  </text>
+  <text x="400" y="280"
+        text-anchor="middle"
+        font-size="24"
+        fill="#777"
+        font-family="Arial">
+    Responsive image example
+  </text>
+</svg>
